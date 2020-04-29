@@ -6,7 +6,9 @@ KAMIStudio is a web-based Python application built using the [Flask microframewo
 
 Its frontend uses [d3.js](https://d3js.org/) and [React](https://reactjs.org/) JavaScript frameworks.
 
-A read-only demo is available at http://kamistudio.ens-lyon.fr/
+KAMIStudio can be installed locally by following the installation instructions [here](https://github.com/Kappa-Dev/KAMIStudio/blob/master/README.md). These instructions allow the user to either install it manually or use a Docker container that can be built using the provided image. The latter option is preferable for the users that don't want to go through the tedious process of installing and configuring Neo4j and MongoDB.
+
+A read-only demo is available at http://kamistudio.ens-lyon.fr/.
 
 
 Here are some pages that may interest you:
