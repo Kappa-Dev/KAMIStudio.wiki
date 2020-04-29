@@ -28,7 +28,7 @@ This package is organized as a 'typical' Flask-app that uses blueprints (see a n
 Additionally, the KAMIStudio app contains some generic top-level directories:
 
 * `static` containing generic static files (css/js/images);
-* `templates` containing generic Jinja templates (such as error pages, (base.html)[https://flask.palletsprojects.com/en/1.1.x/patterns/templateinheritance/], etc);
+* `templates` containing generic Jinja templates (such as error pages, [base.html](https://flask.palletsprojects.com/en/1.1.x/patterns/templateinheritance/), etc);
 * `instance` contains instance-specific configurations (see more details [here](https://flask.palletsprojects.com/en/1.1.x/config/#instance-folders)).
 
 Finally, the top-level
