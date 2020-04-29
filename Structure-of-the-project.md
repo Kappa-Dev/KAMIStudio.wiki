@@ -16,22 +16,24 @@ Let's have a closer look at the directories:
 
 ## Package `kamistudio`
 
-This package is organized as a 'typical' Flask-app that uses blueprints (see a nice [article](https://hackersandslackers.com/flask-blueprints/) explaining them).
+This package is organized as a 'typical' Flask-app that uses blueprints (see a nice [article](https://hackersandslackers.com/flask-blueprints/) explaining them). It includes the following blueprint packages (and respectively directories):
 
+* `home` blueprint for the home page showing the list of corpora and models, allowing to create and import one;
+* `corpus` blueprint for the corpus-related functionality: corpus view, addition or import of new interactions, definitions, model instantiation, etc.; 
+* `model` blueprint for the model-related functionality: model view, Kappa generation, etc.;
+* `action_graph` blueprint for generic (for both corpora and models) action-graph-related functionality;
+* `nuggets` blueprint for generic (for both corpora and models) nugget-related functionality;
+* `definitions` blueprint for generic (for both corpora and models) protein-definition-related functionality;
 
+Additionally, the KAMIStudio app contains some generic top-level directories:
 
-### Blueprint packages
+* `static` containing generic static files (css/js/images);
+* `templates` containing generic Jinja templates (such as error pages, (base.html)[https://flask.palletsprojects.com/en/1.1.x/patterns/templateinheritance/], etc);
+* `instance` contains instance-specific configurations (see more details [here](https://flask.palletsprojects.com/en/1.1.x/config/#instance-folders)).
 
-* `home`
-* `corpus`
-* `model`
-* `action_graph`
-* `nuggets`
-* `definitions`
+Finally, the top-level
 
-
-### Flask-specific packages
-
-* `static`
-* `templates`
-* `instance`
+* `config.py` default top-level configurations;
+* `exceptions.py` KAMIStudio custom exceptions;
+* `utils.py` a set of utilities (like checking db connections, etc.); 
+* `__init__.py` a file containing the application factory (see more details [here](https://flask.palletsprojects.com/en/1.1.x/tutorial/factory/)).
