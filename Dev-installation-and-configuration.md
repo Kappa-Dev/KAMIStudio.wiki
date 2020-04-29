@@ -1,0 +1,1 @@
+Here you can find installation and configuration instruction for development.
