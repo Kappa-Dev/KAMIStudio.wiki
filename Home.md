@@ -1,4 +1,10 @@
-Welcome to the KAMIStudio developer's wiki! Here are some pages that may interest you:
+Welcome to the KAMIStudio developer's wiki! 
+
+KAMIStudio is a bio-curation environment for modelling cellular signalling implementing the KAMI framework. It is also a part of a larger Kappa project. See a short [tool paper](https://link.springer.com/chapter/10.1007/978-3-030-31304-3_20).
+
+
+
+Here are some pages that may interest you:
 
 * [Structure of the project](https://github.com/Kappa-Dev/KAMIStudio/wiki/Structure-of-the-project)
 * [Dev installation and configuration](https://github.com/Kappa-Dev/KAMIStudio/wiki/Dev-installation-and-configuration)
