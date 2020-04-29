@@ -1,0 +1,1 @@
+Here you can find some instructions on how to create and configure the Docker container distributed along with KAMIStudio
