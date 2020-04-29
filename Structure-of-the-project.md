@@ -16,6 +16,9 @@ Let's have a closer look at the directories:
 
 ## Package `kamistudio`
 
+This package is organized as a 'typical' Flask-app that uses blueprints (see a nice [article](https://hackersandslackers.com/flask-blueprints/) explaining them).
+
+
 
 ### Blueprint packages
 
