@@ -6,11 +6,11 @@ The KAMIStudio repository consists of the following directories:
 
 and the following files:
 
-* `setup.py` the setup file for `python setup.py install`
-* `configure.py` KAMIStudio configuration script for `python configure.py`
-* `run.sh` bash script for starting the KAMIStudio app (`./run.sh`)
-* `Dockerfile` a file containing instructions for assembling a Docker container (see https://docs.docker.com/engine/reference/builder/ for more details on dockerfiles). 
-* `docker-compose.yml`
+* `setup.py` the setup file for `python setup.py install`;
+* `configure.py` KAMIStudio configuration script for `python configure.py`;
+* `run.sh` bash script for starting the KAMIStudio app (`./run.sh`);
+* `Dockerfile` a file containing instructions for assembling a Docker container (see https://docs.docker.com/engine/reference/builder/ for more details on dockerfiles);
+* `docker-compose.yml` a Docker compose file for assembling a multi-container app (one container for the Neo4j db, one for MongoDB and one for the KAMIStudio app, see https://docs.docker.com/compose/ for more details)
 
 Let's have a closer look at the directories:
 
