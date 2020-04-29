@@ -4,7 +4,7 @@ KAMIStudio is a bio-curation environment for modelling cellular signalling imple
 
 KAMIStudio is a web-based Python application built using the [Flask microframework](https://flask.palletsprojects.com/en/1.1.x/). 
 
-A read-only demo is available at http://kamistudio.ens-lyon.fr/home (please, check from time to time if it's still running).
+A read-only demo is available at http://kamistudio.ens-lyon.fr/
 
 
 Here are some pages that may interest you:
