@@ -1,17 +1,15 @@
-# Structure of the project
-
 The KAMIStudio repository consists of the following directories: 
 
-* `kamistudio` the main KAMIStudio application package
-* `examples` a set of example .JSON files that can be used to import a corpus, interactions and a model.
+* `kamistudio` the main KAMIStudio application package;
+* `examples` a set of example .JSON files that can be used to import a corpus, interactions and a model;
 * `db` a set of database resources needed for configuring Neo4j in the KAMIStudio Docker container.
 
 and the following files:
 
-* `setup.py`
-* `configure.py`
-* `run.sh`
-* `Dockerfile`
+* `setup.py` the setup file for `python setup.py install`
+* `configure.py` KAMIStudio configuration script for `python configure.py`
+* `run.sh` bash script for starting the KAMIStudio app (`./run.sh`)
+* `Dockerfile` a file containing instructions for assembling a Docker container (see https://docs.docker.com/engine/reference/builder/ for more details on dockerfiles). 
 * `docker-compose.yml`
 
 Let's have a closer look at the directories:
