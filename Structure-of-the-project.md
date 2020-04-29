@@ -2,9 +2,9 @@
 
 The KAMIStudio repository consists of the following directories: 
 
-* `kamistudio`, the main KAMIStudio application package
-* `examples`, a set of example .JSON files that can be used to import a corpus, interactions and a model.
-* `db`, a set of database resources needed for configuring Neo4j in the KAMIStudio Docker container.
+* `kamistudio` the main KAMIStudio application package
+* `examples` a set of example .JSON files that can be used to import a corpus, interactions and a model.
+* `db` a set of database resources needed for configuring Neo4j in the KAMIStudio Docker container.
 
 and the following files:
 
@@ -21,16 +21,16 @@ Let's have a closer look at the directories:
 
 ### Blueprint packages
 
-`home`
-`corpus`
-`model`
-`action_graph`
-`nuggets`
-`definitions`
+* `home`
+* `corpus`
+* `model`
+* `action_graph`
+* `nuggets`
+* `definitions`
 
 
 ### Flask-specific packages
 
-`static`
-`templates`
-`instance`
+* `static`
+* `templates`
+* `instance`
