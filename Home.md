@@ -4,7 +4,7 @@ KAMIStudio is a bio-curation environment for modelling cellular signalling imple
 
 KAMIStudio is a web-based Python application built using the [Flask microframework](https://flask.palletsprojects.com/en/1.1.x/). Its backend uses the [ReGraph](https://github.com/Kappa-Dev/ReGraph) and [KAMI](https://github.com/Kappa-Dev/KAMI) Python libraries developed in the same project. The above-mentioned libraries use Neo4j database and, in addition, KAMIStudio itself uses MongoDB to store persistently some auxiliary data structures (rules, protein definitions, meta-data of corpora and models).
 
-Its frontend uses [d3.js](https://d3js.org/) and [React](https://reactjs.org/) JavaScript frameworks.
+Its frontend uses [d3.js](https://d3js.org/) and [React](https://reactjs.org/) JavaScript frameworks. To debug the React-related functionality, you may consider using a browser plugin _react developer tools_.
 
 KAMIStudio can be installed locally by following the installation instructions [here](https://github.com/Kappa-Dev/KAMIStudio/blob/master/README.md). These instructions allow the user to either install it manually or use a Docker container that can be built using the provided image. The latter option is preferable for the users that don't want to go through the tedious process of installing and configuring Neo4j and MongoDB.
 
