@@ -50,9 +50,15 @@ This folder contains the following files:
 
 ## Folder `db`
 
-This folder is used for creating a Docker container for KAMIStudio. It contains some resources needed to properly configure the database containers. It serves a doble-purpose:
+This folder is used for creating a Docker container for KAMIStudio. It contains some resources needed to properly configure the database containers. It serves a double-purpose:
 
 1. provides necessary resources (i.e. Neo4j plug-ins an configurations),
 2. provides directories where Neo4j and MongoDB will store their data, when container is created.
 
- 
+`db/neo4j/plugins`
+`db/neo4j/conf`
+
+[APOC](https://neo4j.com/developer/neo4j-apoc/)
+The latest APOC jar can be downloaded [here](https://github.com/neo4j-contrib/neo4j-apoc-procedures/releases) (please, pay attention to the compatibility with the Neo4j version)
+
+[Graph Algorithms](https://neo4j.com/docs/graph-algorithms/current/) (is now deprecated, you may consider moving KAMIStudio to [Graph Data Science](https://neo4j.com/docs/graph-data-science/current/)
