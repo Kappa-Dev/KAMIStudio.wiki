@@ -25,6 +25,8 @@ This package is organized as a 'typical' Flask-app that uses blueprints (see a n
 * `nuggets` blueprint for generic (for both corpora and models) nugget-related functionality;
 * `definitions` blueprint for generic (for both corpora and models) protein-definition-related functionality;
 
+Every blueprint package typically contains the directory `templates` with the blueprint specific Jinja-templates, the directory `static` with the static files and the file `views.py` containing all the [routes](https://hackersandslackers.com/flask-routes/) in the blueprint.
+
 Additionally, the KAMIStudio app contains some generic top-level directories:
 
 * `static` containing generic static files (css/js/images);
@@ -37,3 +39,20 @@ Finally, the top-level
 * `exceptions.py` KAMIStudio custom exceptions;
 * `utils.py` a set of utilities (like checking db connections, etc.); 
 * `__init__.py` a file containing the application factory (see more details [here](https://flask.palletsprojects.com/en/1.1.x/tutorial/factory/)).
+
+## Folder `examples`
+
+This folder contains the following files:
+
+* `egfr_corpus.json` JSON-representation of an example corpus for KAMIStudio import (part of the EGFR signalling pathway);
+* `egfr_interactions.json` JSON-representation of interactions for batch-import;
+* `egfr_model.json` an example model for KAMIStudio import (instantiated EGFR corpus).
+
+## Folder `db`
+
+This folder is used for creating a Docker container for KAMIStudio. It contains some resources needed to properly configure the database containers. It serves a doble-purpose:
+
+1. provides necessary resources (i.e. Neo4j plug-ins an configurations),
+2. provides directories where Neo4j and MongoDB will store their data, when container is created.
+
+ 
