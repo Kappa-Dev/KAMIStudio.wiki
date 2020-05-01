@@ -53,12 +53,13 @@ This folder contains the following files:
 This folder is used for creating a Docker container for KAMIStudio. It contains some resources needed to properly configure the database containers. It serves a double-purpose:
 
 1. provides necessary resources (i.e. Neo4j plug-ins an configurations),
-2. provides directories where Neo4j and MongoDB will store their data, when container is created.
+2. provides directories where Neo4j and MongoDB will store their data, when container is created (Docker container will use the folders `db/noe4j/data` and `db/mongo/data` to store Neo4j and Mongo data respectively).
 
-`db/neo4j/plugins`
-`db/neo4j/conf`
+KAMIStudio is distributed along with the two Neo4j plugins (`db/neo4j/plugins`) used for transformation and visualization of graphs underlying knowledge corpora: 
 
-[APOC](https://neo4j.com/developer/neo4j-apoc/)
-The latest APOC jar can be downloaded [here](https://github.com/neo4j-contrib/neo4j-apoc-procedures/releases) (please, pay attention to the compatibility with the Neo4j version)
+* [APOC](https://neo4j.com/developer/neo4j-apoc/) is needed for ReGraph, the latest APOC jar can be downloaded [here](https://github.com/neo4j-contrib/neo4j-apoc-procedures/releases) (please, pay attention to the compatibility with the Neo4j version);
 
-[Graph Algorithms](https://neo4j.com/docs/graph-algorithms/current/) (is now deprecated, you may consider moving KAMIStudio to [Graph Data Science](https://neo4j.com/docs/graph-data-science/current/)
+* [Graph Algorithms](https://neo4j.com/docs/graph-algorithms/current/) is needed to find connected components used by the visualization (is now deprecated, you may consider moving KAMIStudio to [Graph Data Science](https://neo4j.com/docs/graph-data-science/current/)).
+
+The `db/neo4j/conf` folder contains the Neo4j configs used in Docker containers.
+
