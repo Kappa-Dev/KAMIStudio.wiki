@@ -76,3 +76,5 @@ Run the application:
 ```
 flask run
 ```
+
+If it appears that the app is not running, you can try `python -m flask run`.
