@@ -31,13 +31,13 @@ You can find error logs that can help you to troubleshoot the application in the
 
 ## Where is the right `kamistudio.conf` (aka configs of KAMIStudio used by Flask)?
 
-On our remote server it is `/var/www/kamistudio/kamistudio.conf`.
+On our remote server it is `/var/www/kamistudio/kamistudio.conf` (_there is a chance that it is actually either ` ~/KAMIStudio/kamistudio/instance/config.py` or ` ~/KAMIStudio/kamistudio.conf`, to verify).
 
 KAMIStudio allows us to create a read-only instance. To make the remote instance read-only `kamistudio.conf` contains the following line:
 ```
 READ_ONLY = True
 ```
-Anytime you update KAMIStudio, do not forget to check in the config file that the parameter `READ_ONLY` is set to `True`.
+Anytime you update KAMIStudio, do not forget to check in the config file that the parameter `READ_ONLY` is set to `True`  (also in ` ~/KAMIStudio/kamistudio/instance/config.py` and ` ~/KAMIStudio/kamistudio.conf`).
 
 In this file you also can find and modify the addresses and credentials for connecting to Neo4j or MongoDB.
 
