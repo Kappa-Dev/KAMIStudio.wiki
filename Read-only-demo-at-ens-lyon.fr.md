@@ -1,6 +1,6 @@
 This page may be of use if you want to update the read-only demo of KAMIStudio hosted at the ens-lyon.fr (http://kamistudio.ens-lyon.fr). Note that we use a non-secure _http_ protocol and our demo is read-only: no updates to the database can be made. 
 
-To get your access rights to the server where the demo is hosted, please contact MILIP. Having received your credentials, you can access to the server using. Please, check with them if you can access the server from outside of LIP (or if there is a VPN you need to connect to).
+To get your access rights to the server where the demo is hosted, please contact MILIP. Please, check with them if you can access the server from outside of LIP (or if there is a VPN you need to connect to).
 
 We use apache2 server and its module [mod_wsgi](https://www.bogotobogo.com/python/Flask/Python_Flask_HelloWorld_App_with_Apache_WSGI_Ubuntu14.php) to host our Flask app.
 
