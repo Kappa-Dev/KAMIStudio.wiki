@@ -31,7 +31,7 @@ You can find error logs that can help you to troubleshoot the application in the
 
 ## Where is the right `kamistudio.conf` (aka configs of KAMIStudio used by Flask)?
 
-On our remote server it is `/var/www/kamistudio/kamistudio.conf` (_there is a chance that it is actually either ` ~/KAMIStudio/kamistudio/instance/config.py` or ` ~/KAMIStudio/kamistudio.conf`, to verify).
+On our remote server it is `/var/www/kamistudio/kamistudio.conf` (_there is a chance that it is actually either ` ~/KAMIStudio/kamistudio/instance/config.py` or ` ~/KAMIStudio/kamistudio.conf`, to verify_).
 
 KAMIStudio allows us to create a read-only instance. To make the remote instance read-only `kamistudio.conf` contains the following line:
 ```
